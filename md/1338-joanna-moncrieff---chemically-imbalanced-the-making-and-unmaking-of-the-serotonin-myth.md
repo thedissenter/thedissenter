@@ -13,7 +13,9 @@
 		"Psychology"
 	],
 	"title": "#1338 Joanna Moncrieff - Chemically Imbalanced: The Making and Unmaking of the Serotonin Myth",
-	"youtubeid": "L0v4UQ0hMsw"
+	"vtt": "1338.vtt",
+	"youtubeid": "L0v4UQ0hMsw",
+	"transcript": "1338.lines.json"
 }
 ---
 RECORDED ON NOVEMBER 17th 2026.  
