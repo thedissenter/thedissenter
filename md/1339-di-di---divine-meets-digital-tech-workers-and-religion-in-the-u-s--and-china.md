@@ -12,7 +12,9 @@
 		"Sociology"
 	],
 	"title": "#1339 Di Di - Divine Meets Digital: Tech Workers and Religion in the U.S. and China",
-	"youtubeid": "LtbIq5sgXkU"
+	"vtt": "1339.vtt",
+	"youtubeid": "LtbIq5sgXkU",
+	"transcript": "1339.lines.json"
 }
 ---
 RECORDED ON NOVEMBER 27th 2026.  
