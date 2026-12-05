@@ -13,7 +13,9 @@
 		"Psychology"
 	],
 	"title": "#1340 Tania Lombrozo - Why We Ask Why: The Science of Explanation and The Human Drive to Understand",
-	"youtubeid": "1CSKzW_nwc4"
+	"vtt": "1340.vtt",
+	"youtubeid": "1CSKzW_nwc4",
+	"transcript": "1340.lines.json"
 }
 ---
 RECORDED ON NOVEMBER 11th 2026.  
