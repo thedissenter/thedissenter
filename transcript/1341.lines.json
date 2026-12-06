@@ -1,0 +1,407 @@
+[
+	{
+		"start_time": "00:00",
+		"speaker": "Ricardo Lopes",
+		"words": "Hello, everyone. Welcome to a new episode of the Dissenter. I'm your host, as always, Richard Lobs, and today I'm joined by Doctor Brett Beheim. He's a group leader at the Max Planck Institute for Evolutionary Anthropology in Leipzig. And today we're going to talk about topics like wealth inequality in subsistence societies, gender disparities, reproductive inequality, cultural change, and other related topics. So Dr. Beheim, welcome to the show. It's a huge pleasure to everyone."
+	},
+	{
+		"start_time": "00:32",
+		"speaker": "Bret Beheim",
+		"words": "Oh, thank you very much. Yeah, it's a pleasure to be on. I'm a big fan of the uh of the YouTube channel actually."
+	},
+	{
+		"start_time": "00:37",
+		"speaker": "Ricardo Lopes",
+		"words": "Well, great, great, great to hear. So I mean, wealth inequality, we tend to have these, or there's this very common idea that subsistence societies, subsistence societies are what people sometimes call the traditional societies, referring to. Hunter-gatherers, horticulturalists, pastoralists, and so on, but mostly hunter-gatherers that they tend to be fairly equal, and then inequality only appears in agricultural societies, industrialized societies, and so on, but Uh, I, I mean, what do we know about wealth inequality in subsistence societies? I mean, is it very common? Is it high? Is it low? Does it depend on the society we're looking at?"
+	},
+	{
+		"start_time": "01:34",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, it definitely does. Um, I mean, I should mention that this is something that, uh, I really am following my colleagues on, uh, especially Monique Borgerhoff Mulder and Cody Ross and Adrian Yei, uh, Aaron Blackwell. Um, AND so I participated in this research, uh, I've contributed data to it, but I can't, I certainly can't say I'm an expert on it. Um, THE larger goal, I think of this program is to try to situate wealth and the concept of inequality into an evolutionary framework. Um, SO we're not just talking about humans and things like GDP and the Gini coefficient. Uh, IN like industrialized populations, but we're talking about what, what does inequality mean in the context of like natural selection and uh long term adaptation, not just in humans like across different species, so like a comparative approach, uh, to studying inequality as a concept, and there's been, you know, in the last 15 years, I think there's basically there's been this tremendous amount of discovery that's happened uh as we bring in different data sets and uh um and sort of leverage this for uh a comparative approach within humans and, and, and across uh species as well. Um, SO it is true that we see uh really extreme forms of inequality. Uh, AND by inequality I mean things like the Gini coefficient, uh, which is a sort of an abstract measure of the relative allocation of, of resources."
+	},
+	{
+		"start_time": "03:04",
+		"speaker": "Ricardo Lopes",
+		"words": "By the way, since you mentioned the Gini coefficient, how is it that you measure wealth inequality in subsistence, subsistence societies? I mean, what kinds of measures do you use?"
+	},
+	{
+		"start_time": "03:17",
+		"speaker": "Bret Beheim",
+		"words": "Well, I mean, you can't use, uh, like, you know, things that you might say would be measured in an, in, in an economic perspective in, in an industrialized economy, like wages, you know, like what's the inequality in wages. That's very difficult to do, uh. In many populations, uh, that, that don't have a lot of market participation or historically haven't had that, um, but you can use other things like for example, if you, uh, were studying a pastoral population, uh, you could calculate the Gini coefficient on the number of cattle that individuals have, uh, and it turns out actually there's a huge inequality there that, uh, pastoral populations tend to have, you know, some individuals have lots of cows and other individuals have very few. Uh, AND there's no upper limit there. Uh, ON the kinds of inequality you could observe, there is an upper limit on things like height. Like you could measure inequality on height, right? Nothing's stopping you. It's a, it's a number, right? You can plug it into the Gini coefficient. Uh, AND it's interesting to think about measuring things like that. So there's another category, uh, besides what's called somatic wealth, which is like physical robustness or grip strength, um, and, uh, material wealth like number of cattle or or hectares of land. Uh, YOU could also measure social wealth like social capital. So how many friends do people have in a social network? How unequal is that distribution? Like there's nothing stopping you from doing that analysis as well, and that's what people do, uh, when they're comparatively looking at, uh, populations that don't have a lot of market participation or money flow, um. Yeah."
+	},
+	{
+		"start_time": "04:59",
+		"speaker": "Ricardo Lopes",
+		"words": "And, and, and so wealth inequality goes associated with health more generally, right?"
+	},
+	{
+		"start_time": "05:07",
+		"speaker": "Bret Beheim",
+		"words": "Well, that's, that's one of the things that this program has found, uh, so, uh, we tend to see, uh, things, outcomes like child mortality, uh, is a very common measure of, uh, uh, sort of like health, overall health or, or, or morbidity. Um, AND we do see an association, uh, empirically, uh, between wealth levels in subsistence populations and outcomes like child mortality, um, I mean this is, this is controlling for other factors, so statistically adding in, uh, things like, uh, whether both parents are present or whether the family has a, a, a good reputation within the community. Um, WE do see this association, additional association, uh, between wealth and, and outcomes like this. Um, YOU also see this on the level of the community. So in communities that are more unequal, and I'm speaking specifically of work that I participated in, in Bolivia, uh, with the Chiane forger horticulturalists, uh, we do see, uh, a relationship between, uh, the level of inequality within a particular community and certain health outcomes like respiratory disease. Um, And so living in a more unequal community tends to raise, uh, I shouldn't say that causally, I should say we tend to observe an association uh between levels of inequality in a particular community, uh, and the average rate at which uh uh certain diseases occur, uh, like, uh, atherosclerosis and uh respiratory diseases like, uh, uh, like tuberculosis."
+	},
+	{
+		"start_time": "06:43",
+		"speaker": "Ricardo Lopes",
+		"words": "Mhm. So we shouldn't assume that just because a particular society's a subsistence one that, uh, there's necessarily high levels of wealth equality,"
+	},
+	{
+		"start_time": "06:59",
+		"speaker": "Bret Beheim",
+		"words": "right? I think that's right. Uh, THERE'S, uh, this particular project that was led by Monique Borgerhoff Mulder and Sam Bowles, uh, that I participated in that tried to measure this broad spectrum. Inequality across uh many different societies, uh, and categorize those product production type, uh, if I remember it right, the level of inequality tended to be highest, uh, in uh horticultural and in agricultural populations. I mean, it's not super surprising. Um, uh, COMPARED to forager horticulturalists, uh, but it really depends on the wealth type, uh, that's something that matters quite a bit. So, uh, relational wealth, uh, you can see quite a bit of inequality there. Uh, NOT so much with, uh, somatic wealth, uh, so like, you know, physical attributes like body weight or height, stature, grip strength, um, there tends to be some boundaries on that, and because people tend not to have a lot of material wealth in certain populations, it's also hard to achieve a certain amount of inequality as measured by the Gini coefficient, um. That isn't necessarily true though with reproductive skew, uh, which is something else that's considered a kind of wealth, like it's sort of a strange thing to think about like how many kids you have is your wealth, um, but in an evolutionary context that makes total sense because that's, you know, that's related to the concept of fitness, right? Um, SO there is also this interest in looking at the inequality in reproductive output as a measure of like inequality in the population."
+	},
+	{
+		"start_time": "08:29",
+		"speaker": "Ricardo Lopes",
+		"words": "And I guess not just that from a strict evolutionary perspective, but also because in subsistence societies, uh, I know that people in modern industrialized societies, uh, that this is something that doesn't come to their mind immediately because it's not something that we're used to in our societies, but having more children. Can, uh, can also correlate with more wealth because the children, as soon as they can in subsistence societies also contribute to the family economy."
+	},
+	{
+		"start_time": "09:09",
+		"speaker": "Bret Beheim",
+		"words": "That's true. I mean, this is tricky to talk about because, uh, you know, viewing children as an economic asset is contentious actually, even, even in a production, in a subsistence production economy because, um, I'm thinking of this really foundational work by Hilly Kaplan, uh, that showed that. Um, IT is true that in certain production systems having children as economic assets, uh, can be valuable after a certain age. The problem is that before that age, uh, they're basically a net loss, and over the course of the childhood, uh, the children can basically be seen as, uh, as a, as a suck on resources, uh, and by the time they reach their full productivity, they're already out of the house or they're not necessarily contributing as much to, uh, the parents. Uh, uh, IN terms of the, the flow, so I mean it's, it is true to say that, you know, there, there's value in having children at a certain point in your life, uh, from like the perspective of a subsistence production economy, um, but you have to look at the whole life course and try to figure out what the, what the net gain gains and losses are for a particular strategy."
+	},
+	{
+		"start_time": "10:18",
+		"speaker": "Ricardo Lopes",
+		"words": "Mhm. Right. I mean, I don't know if this is something that we can necessarily conclude from the literature, but it seems to me, and I want to hear your thoughts on this, but it seems to me that wealth inequality, or at least higher levels of wealth inequality, it tends to occur more in ecological contexts where because of the, for example, the kind of food production that people have, for example, like through agriculture or small forms of agriculture like in horticultural societies or if you have, for example For example, cattle and you are a herder in a pastoral society, I mean, that it's easier to accrue wealth when the kind of food production that you have allows for you to accumulate resources, right? Yeah,"
+	},
+	{
+		"start_time": "11:22",
+		"speaker": "Bret Beheim",
+		"words": "that's true. I mean, that's, that's a very classic argument about the uh Sort of the the nature of the emergence of inequality as a as a phenomenon is that you have to have uh resources that can be defended or uh accumulated in a single place like a granary, uh talking about the origins of like early states uh being organized around the defense of resources having a highly it doesn't necessarily have to be um. Something that is produced agriculturally, it could also be a natural resource that can be, uh, guarded or defended against, uh, like just a river, right, uh, itself, um, but, uh, yeah, that, that's certainly, uh, sort of in an ecological framing, uh, thinking about like a patchy resource that can be, uh, that can be monopolized or defended in some way, uh, is definitely the basis for our understanding about the origins of inequality."
+	},
+	{
+		"start_time": "12:17",
+		"speaker": "Ricardo Lopes",
+		"words": "Mhm. So another topic that I would like to ask you about, and I think this is one where you worked in, in, in a more direct way. I mean, how do subsistence activity shape the formation and the extent of female social? Networks, particularly when it comes to connections with other women and non-kin. I mean, uh, how does, for example, female cooperation in uh foraging or hunter-gatherer, forager or hunter-gatherer societies compared to horticultural societies?"
+	},
+	{
+		"start_time": "12:58",
+		"speaker": "Bret Beheim",
+		"words": "Um, WELL, I can definitely talk about the horticultural aspects, uh, with the. OK, um, so they, they, uh, live in a mixed subsistence economy. There's a lot of wage labor nowadays, so it's difficult to talk about them as a Uh, uh, as, as, you know, purely a horticulturalist population or something like that, they also hunt and fish, uh, and, uh, uh, grow food in gardens, um. In, uh, the communities I've worked in, uh, more recently, many men have, uh, access to some kind of wage labor using a motorcycle or a boat motor to get around. Uh, CELL phones are ubiquitous now as well, so I mean, we're really, we're talking about a different world now"
+	},
+	{
+		"start_time": "13:39",
+		"speaker": "Ricardo Lopes",
+		"words": "than do, do they have internet as well?"
+	},
+	{
+		"start_time": "13:42",
+		"speaker": "Bret Beheim",
+		"words": "Uh, YEAH, in many cases they do. Uh, SO, uh, in one community that I visited, um, a couple of years ago, they just got a Starlink connection. And so, uh, one household was able to turn on Starlink for the afternoon every day and basically turn them, turn their house into an internet cafe, um, and it was, it was very convenient as a visiting researcher actually to be able to access that. Uh, BUT, uh, uh, but also"
+	},
+	{
+		"start_time": "14:10",
+		"speaker": "Ricardo Lopes",
+		"words": "for the, so, so an internet cafe, were they making money with that? I mean, by allowing other people to use the"
+	},
+	{
+		"start_time": "14:17",
+		"speaker": "Bret Beheim",
+		"words": "internet. Yeah, this is also a defendable resource, right? So people are paying a small amount to come over and visit and, and use the internet, um, and so, yeah, this is the, this is the modern context here of, of doing field research in subsistence populations is, you know. Uh, ASKING people what apps they're using right now on their phones, and learning what games are cool with the kids,"
+	},
+	{
+		"start_time": "14:40",
+		"speaker": "Ricardo Lopes",
+		"words": "uh, so they, they are no longer, uh, uh, uh, such isolated societies,"
+	},
+	{
+		"start_time": "14:47",
+		"speaker": "Bret Beheim",
+		"words": "right? Uh, I think that's accurate. I think that, you know, kind of, you know, just as a, as a small diversion here tangent, uh, it does feel like just from my perspective that we're, we're entering this phase of, uh, A social existence, uh, as a species where we have this kind of hyperconnectivity everywhere, like people have some kind of access to the internet or they're able to share news, uh, information, even in communities that don't have internet access, um, I, uh, directly observed kind of this process where people would come into a town with phones that they have, they, they would charge the phone up. They would download a bunch of stuff and then they would take it back to uh their village, which they might not return for a couple months, but they'd have videos, they'd have movies. Uh, THEY, you know, exchange messages on social media,"
+	},
+	{
+		"start_time": "15:37",
+		"speaker": "Ricardo Lopes",
+		"words": "and some of these more people from these more traditional societies sometimes also have, uh, I mean, connect very regularly with people from industrialized societies by trading and so on, right."
+	},
+	{
+		"start_time": "15:55",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, of course, and, uh, to get back to the more specific question of kind of gender divisions of labor, um, uh, certainly that, that's a very active research focus for I think many people who are, who are looking at this is how do, uh, men and women differently participate in like a market economy if it's coming into their community in some way. Uh, THE kind of information flows that move along gendered lines is also super interesting. So one of my big interests has been language change, uh, in, uh, in, in, uh, the, the populations that I've worked with and specifically, um, working either with, uh, people who speak an indigenous language or a sort of a national language like Spanish or Portuguese. Uh, IN, in Central and South America, and, uh, for historically for, for the, you know, the observation period that I've seen data on. Uh, THE group that I've worked with, the Chiane, uh, have had a pretty strict division of labor when it comes to language proficiency, uh, bilingualism, I mean, uh, so, uh, men, older men, uh, tended to have a much, uh, uh, you could say more fluent level of Spanish competency, uh, than women, which I think reflected their participant differential participation in the marketplace. Um, THAT'S radically changed in the last 10 years, 15 years. Uh, THERE'S now parity, I would say, in, uh, the ways that, uh, bilingualism or multilingualism can be assessed in, in the communities that I've worked in, uh, and that reflects the sort of underlying changes in the marketplace, uh, for, for men and women. Uh, BUT also the information exposure. So I mean, it is the case, I would say that uh in the populations I work in now, pretty much everybody has access to maybe 3 or 4 hours of screen time a day. Uh, WHICH is remarkable to say for a population that might not necessarily even have like an electrical grid, right, uh, because, uh, sort of a standard strategy, I think, uh, now is to use, uh, solar panels and, you know, connected to a car battery and you can charge your phone basically indefinitely without access to a, uh, a solar grid, um, so all these things are coming together to affect our, you know. Basic questions about uh the timing of fertility, ideal family size, uh, how, uh, individuals share in the division of labor, the, you know, child rearing, uh, and what's called alocare, which is, you know, getting assistance from other people to help raise children. Um, And uh I think there's a lot of interesting questions about this process of change, but we also have a nice baseline too from, uh, uh, you know, maybe 20 or 30 years of collecting field data on this to be able to say what, what were the typical patterns we see, uh, when it comes to this, and, uh, the basic phenomenon which I think is super interesting is that uh this is, I'm thinking specifically of a paper that just came out uh led by Jordan Martin, Jordan Scott Martin, uh, that showed, uh, this. Cooperativeness when it comes to reproductive output with the Tsimane, um. And specifically, uh, uh, sort of to to talk about it statistically, uh, we see these clusters of high fertility, uh, on a, on a landscape looking at the populations that we study. Uh, THAT can't be fully explained by things like high fertility lineages, uh, or the levels of wealth in a particular community. Um, IT seems like, uh, there's actually some, uh, effect that comes from being around people who are having a lot of kids on your own fertility. OK. And"
+	},
+	{
+		"start_time": "19:41",
+		"speaker": "Ricardo Lopes",
+		"words": "what, what kind of effect does it tend to increase your fertility?"
+	},
+	{
+		"start_time": "19:46",
+		"speaker": "Bret Beheim",
+		"words": "That's right, it's a positive effect. That's the that's the big finding. So this is consistent with The idea it's something like a coordination game that uh if individuals around you are doing something then uh the resources that are sort of that facilitate you doing that are increased as well so it's not like a zero-sum interaction where you're competing over different, you know, the resources of one individual suppresses the uh the use of resources by one individual suppresses the ability for the other individual to use those resources. It's, it's more that there's a complementarity. Uh, AND I think that's kind of amazing that we can, we can get such a clean effect, uh, in this particular, uh, this particular analysis, um, and, uh, the, I guess one of the analogies might be in, uh, in economics they talk about what's called network externalities, uh, so there's this phenomenon where, uh, If everybody around you is using, say, uh, a Macintosh or a Mac, uh, then it's actually much easier for you to adopt a Mac yourself because you can always ask people for help and they can tell you what to do, um, but if everybody around you is using a PC or a Windows computer, then it's actually very difficult or it's marginally a little bit less easy to adopt, uh, a rare item because there's just not a lot of people in your social network who are using that item, um. And I think something similar is happening in a reproductive context, uh, based on these results that uh these sort of, you know, traditions of high fertility and low fertility, uh, can be seen statistically. In terms of these clusters of of reproductive output, uh, that we've shown in this analysis."
+	},
+	{
+		"start_time": "21:25",
+		"speaker": "Ricardo Lopes",
+		"words": "Mhm. So, uh, and about gender disparities, I mean, you, you've also done some work on that. What leads to gender disparities in material and educational resources? Which factors play a role in that?"
+	},
+	{
+		"start_time": "21:44",
+		"speaker": "Bret Beheim",
+		"words": "Uh, WELL, actually we've shown in, uh, a couple of papers that there's, uh, surprisingly little gender disparity, which is kind of neat, uh, in, in, in studying the sort of the differential inheritance of wealth, for example. Um, IF you focus on things like social capital, social wealth, uh, or somatic wealth, uh, it's very difficult to find examples where there's a clear difference between the heritability of that wealth, uh, for boys and for, for girls, uh, within families. Uh, THERE, there's, there's, there's examples we found, uh, in, in one review paper recently, um, from, uh, uh, I think it was 2019. Um, WHERE there was a few that that clearly did show statistically significant differences, uh, but for the most part, it's very difficult to find non-material forms of wealth, where you see those kinds of gross differences in, in the, in the heritability of wealth across genders. Um, MATERIAL is a different story, and, uh, you really have to get into the sort of cultural context in which, uh, particular inheritance systems works. I mean, matrilineal versus patrilineal inheritance is, is the, is basically the starting place for understanding why there would be persistent differences. Um, SO, uh, there's a couple of papers that I participated in, uh, that studied a population in southwest China called the Mosuo, uh, that were led by, uh, Siobhan Madison. And uh in that population, well, actually it's kind of two populations. One of them is uh matrilineal, um, and the other one is patrilineal, and the wealth inheritance systems work differently. It's the same ethnic group or very similar ethnic groups, uh, they're both called the Mosul, uh, but they have different inheritance systems, and we can see associated with that very different patterns of wealth, uh, uh, inequality and inheritance, so, um. You know, the, uh, one of the most basic questions that we ask in evolutionary anthropology is what are the determinants of reproduction, like what might motivate an individual to decide to have a certain number of kids or to stop having kids or to, you know, have an ideal family size. Uh, AND in that population, uh, we found that the inheritance system itself is strongly associated with, uh, the probability of stopping once you have a certain composition of kids."
+	},
+	{
+		"start_time": "24:13",
+		"speaker": "Ricardo Lopes",
+		"words": "COMPOSITION, does that mean, does that, does that mean having a certain number of boys or girls,"
+	},
+	{
+		"start_time": "24:20",
+		"speaker": "Bret Beheim",
+		"words": "exactly. So, um, so we can talk about this using what's called the parity progression ratio, uh, which is this, uh, it's basically a calculation that determines for a given age, uh, what's the probability that you're going to stop reproducing or, uh, or not stop reproducing, and we Analyze this from the perspective of how many kids do you already have, so what's called the parity level, um, and then what's the actual gender composition of those kids in terms of boys and girls, and in, uh, the matrilineal population in the most, uh, we couldn't actually tell if there was a big difference between having two boys or having two girls, for example, if you have two children, your parity is 2. Um, AND, uh, you know, that was kind of a neat result, uh, but if we look at the patrilineal subgroup of the population, there's a very large difference in your stopping probability if you have two girls versus having two boys, and it completely goes along with the inheritance pattern, uh, that if you don't have anyone in your family who's going to be able to inherit the wealth, uh, in your particular society. Uh, SO having two girls in a patrilineal population, the probability that you have another kid is much, much higher, uh, for a given age and, uh, level of wealth, uh, and the implication there is that sort of the, the, the social forms and the cultural institutions that you live inside have a big impact on your reproductive decision making. Right, because the, the question, can I, you know, do I want to produce a boy? Do I want to try to produce a boy, having had two girls, uh, we can detect this statistically, uh, looking at the, uh, observed data that, that's collected by, uh, by anthropologists there."
+	},
+	{
+		"start_time": "26:12",
+		"speaker": "Ricardo Lopes",
+		"words": "Uh, BUT does that also translate into how much you invest in boys and girls or not?"
+	},
+	{
+		"start_time": "26:21",
+		"speaker": "Bret Beheim",
+		"words": "Um, A little bit. So, uh, in a more recent paper we did see, I mean, the, in this particular population, uh, there are sex differences in education and in, uh, levels of income. This is a population that, that, uh, participates in wage labor, um. And there are differences between the matrilineal and the patrilineal populations as well, uh, so there's more inequality in the patrilineal group, uh, for men versus women, uh, than in the matrilineal group where it's much more equal, um. And uh I mean that's consistent with the inheritance system, like it's not to say the inheritance system is causing this, but I mean everything's causing each other, right, and sort of in an observational context that's usually as far as we can get as we think, you know, the causal directions are often bidirectional, uh, and when we're trying to understand the evolution of an inheritance system, we have to look at the way wealth is, you know, uh, is the inequality of wealth structures, uh, the propagation of the inheritance system, but then the inheritance system. Structures the propagation of the wealth, right? And so it kind of goes together in this uh this uh co-evolving system."
+	},
+	{
+		"start_time": "27:32",
+		"speaker": "Ricardo Lopes",
+		"words": "But, but I mean these matrilineal and patrilineal systems, these inheritance systems, do we know if they evolve in response to certain particular ecological conditions, or are they mostly just transmitted culturally?"
+	},
+	{
+		"start_time": "27:55",
+		"speaker": "Bret Beheim",
+		"words": "Uh, I don't know actually. This is something that, that goes outside of my, my domain of expertise. Uh, I could certainly give you some references to some people who do really work on this. Um, YEAH, I,"
+	},
+	{
+		"start_time": "28:06",
+		"speaker": "Ricardo Lopes",
+		"words": "I mean, we, we can talk about that later then. I, I mean after the interview. So, uh, when it comes to reproductive inequality, how does it compare, uh, how does reproductive inequality in humans compare to other mammals?"
+	},
+	{
+		"start_time": "28:24",
+		"speaker": "Bret Beheim",
+		"words": "Um, SO what we mean by reproductive inequality is, uh, the Variance between uh between different parents in terms of the number of kids they have or different adults within a population, so, uh, that's the, the, the phrase that you specifically is the reproductive skew, um, so in a population that's fifty-fifty men and women, uh, by definition, the average number of children for both men and women has to be the same, even if there's differences. I mean that's just like a mathematical identity. Um, BUT there can be gross differences in how that reproductive output is allocated within each, uh, within each gender, so, uh, one individual might produce all of the children, for example, in like a really simple situation, uh, and then that could be with every individual of the other sex. Um, SO there's going to be a dramatic difference in the reproductive skew between men and women in that situation, but the average number of children is going to be the same for men and for women in that scenario. Um, SO, uh, the SKU itself, we can ask, you know, is there a difference in the SKU for men and women? Um, HOW much skew is there, uh, and then how does that compare within, uh, the human species across populations, and then how does that compare across different species, uh, and I mean mammals are a good target here. This is the paper that Cody Ross led, uh, recently, um, that, uh, uh, tried to situate the human observed reproductive skew from all these different field sites where data is coming in, uh, with comparable data from non-human mammals. Um, AND the basic answer is that the levels of SKU, the levels of inequality for humans are relatively low. Uh, COMPARED to many other mammals, so like bears, uh, tend to have really high differences in reproductive skew between males and females, uh, chimpanzees as well. Um, BUT, uh, for, for males and females, for humans, it tends to be roughly the same, um, that definitely manifests differently though if you're talking about a polygynous society versus a society with a normative monogamy, and that, that, I mean it may be as you might expect, there's much more skew, uh, differences between males and females. Uh, IN a very normatively polygynous society versus a non-polygynous one. Yeah,"
+	},
+	{
+		"start_time": "30:59",
+		"speaker": "Ricardo Lopes",
+		"words": "because in a normatively polygynous society, it tends, there tends to be sort of an elite of men who out to reproduce the other men, and, uh, they, they tend to uh reproduce with with lots of women, right?"
+	},
+	{
+		"start_time": "31:16",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, basically, um, but I mean that's, it's tricky to talk about though because there's also societies that Uh, have polygyny, but it's not extremely common and it's not extremely, uh, uh, uh. There's not massive differences in reproductive output, um, so again, you know, looking about the, the field context like working with the Tsimane, um, in Bolivia, uh, there is polygyny, uh, that exists there, but it's only a minority of individuals who participate in it, uh, and, uh, we don't see in that particular population a really gross difference in reproductive skew, uh, between, uh, males and females, so. Um, I mean, just sort of speaking in the abstract sense, like if you have a very strongly marked polygynous society with lots of polygyny taking place, uh, then you on average, you tend to see a difference in the skew between men and women, um, but that doesn't seem to be the case, uh, in pop in any given population that, uh, that has polygyny because it might not necessarily be quite common, uh, and that seems to be. The, I mean there was this recent argument that I, I saw by Mark Del that uh this is actually probably the, the most common situation that most polygynous quote unquote societies are still pretty monogamous in the sense that um most couplings are monogamous or they, you know, the serial monogamy or something like that, um, so classifying humans sort of in the larger context of different reproductive structures. Um, WE'RE pretty monogamous for, uh, for mammals, it seems, um."
+	},
+	{
+		"start_time": "32:55",
+		"speaker": "Ricardo Lopes",
+		"words": "Uh, ALSO, because I imagine that even in societies where polygyny is allowed, uh, I mean, you being able to, uh, have a polygynous marriage or not also depends on your ability to have access to enough, enough resources to sustain a larger family, correct?"
+	},
+	{
+		"start_time": "33:19",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, that's right, um, so I mean there's this, uh, uh, this, this basic question about what the, you know, what are the circumstances under which you can get the evolution of polygyny as a phenomenon, um. And, uh, sort of what's the uh the relationship for example between polygyny and wealth, uh, and I think this is the this is the focus of an active area of research actually right now on this phenomenon called the polygyny paradox, um, and, uh, yeah, I, I can't really say that I'm an expert on this, but I know people who are. I would specifically direct you to Cody Ross and Sam Bowles who've done the most work on this."
+	},
+	{
+		"start_time": "33:58",
+		"speaker": "Ricardo Lopes",
+		"words": "Yeah, yeah, yeah, uh, uh, but then, uh, I mean, just to close off this question, uh, other mammals, um, uh, I, I mean, there's higher levels of reproductive inequality in other mammals, is that it? Yeah,"
+	},
+	{
+		"start_time": "34:14",
+		"speaker": "Bret Beheim",
+		"words": "that, well, the, the difference between reproductive inequality between men and women specifically, um, that, that tends to be, I think the most interesting question is if there's a substantial amount of Uh, of differential skew like in the scenario, you know, sort of the, the, the, the stereotypical scenario where you have a single dominant male who's, uh, having multiple females, uh, uh, children, and so there's more skew among males than there are among females, uh, and I mean the, the statistical descriptions here are pretty straightforward that for, for humans as a species, this tends to be much lower levels of differential skew. Then other mammals. Uh, AND, uh, even within our species, uh, there's some variation, uh, but, uh, really I would say the place to start when trying to understand that is the polygyny versus non-polygyny, uh, uh, institutional settings."
+	},
+	{
+		"start_time": "35:11",
+		"speaker": "Ricardo Lopes",
+		"words": "Mhm. Right. So let's talk about the culture and cultural change, and one thing that you've studied is the evolution of the canoes of East East Oceania. So, uh, how did you study that and what did you learn from it?"
+	},
+	{
+		"start_time": "35:31",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, so this is work in collaboration with, uh, Doctor Adrian Bell, uh, who himself is a part of the Tongan diaspora, uh, and studies, uh, uh, Oceania from sort of an emic and edic perspective, uh, and we did this work actually when we were in grad school together and, uh, there was this great paper by Deb Rogers and, uh, Paul Ehrlich. That uh was studying the uh the technological complexity and uh uh cultural complexity associated with uh different voyaging canoes across the Pacific. And the, uh, the basic problem I was taking this from the perspective of kind of a data question is how do we know how complex or how uh uh uh structured the uh the particular design features on particular canoes are uh mostly this is coming from historical accounts. Uh, SO having, uh, you know, there's this data problem that, you know, we're talking about canoes which for the most part don't exist anymore, uh, and so we're often going off of museum specimens or, uh, and not necessarily even of canoes, but like little toy canoes that were collected, you know, 150 years ago, put in a museum. Um, Uh, ETHNOGRAPHIES, uh, visiting, uh, uh, visiting anthropologists or visiting observers who are documenting what they're seeing, uh, maybe 100 years ago or 120 years ago, and writing those down. So this is the kind of information we have to figure out what the different canoe configurations were, uh, on different, different Pacific islands, um. And then, uh, the project that we were interested in for this, uh, this analysis was, uh, how much can we map this cultural diversity onto, uh, things like the size of the islands, uh, the population size, the ecological types of islands that we're looking at, um, and then, uh, how much can we make, uh, claims about or just the centrality of the islands and sort of the larger, uh, uh, uh, trade corridors in the Pacific. Um, AND, uh, what we found, I think, I mean, we did this analysis like 15 years ago. WAS, uh, that there was a, uh, there was a pretty strong ecological signal that you could, uh, you could explain quite a bit of the variation that's observed, you know, in this collection of very patchy, very noisy data, uh, in terms of the cultural complexity of these, uh, uh, different canoes, uh, by the ecological, but also the, uh, uh, the social aspects of the island that a particular, uh, canoe design was being seen in. Um, AND that's consistent with sort of understanding the diffusion process of canoe technology as it's moving across from, uh, from west to east as it's moving across the Pacific, uh, but also the sort of ecological requirements or ecological support you need to maintain certain kinds of canoe designs like a double hull canoe, which is, you know, these two different full-sized hulls that are attached together by a platform, uh, versus another design which is using an outrigger, um. And uh it doesn't involve a second hull, so that kind of thing is something that that really maps onto uh basic questions like do you have enough wood on the islands that you're that you're living on to be able to produce those kinds of things, um, so that was the that was the basic goal of that analysis and I think it was uh it told a nice story."
+	},
+	{
+		"start_time": "39:07",
+		"speaker": "Ricardo Lopes",
+		"words": "Mhm. So I, I would also like to ask you about literature because you've studied how literature evolves in terms of how, uh, topics in books, uh, change over time and particularly long-term change. So is that driven by, uh, individual change of authors or is it by cohort turnover in author populations?"
+	},
+	{
+		"start_time": "39:36",
+		"speaker": "Bret Beheim",
+		"words": "It's mostly the latter Um, so this is, uh, to kind of zoom out here a little bit. I mean, the, the, the basic questions that motivate me or interest me actually have to do with understanding long term cultural change within a population. So, you know, the arrival of cell phones and the effect that has on reproductive patterns is really neat, social networks, uh, but we also have, besides field data, uh, we have access to these long-term archives that allow us to look over centuries. And that's a, it's a very different kind of data. Um, BUT, uh, it potentially allows us to look at dynamics that would be too difficult to document, uh, short term, if they were happening like right now in front of us, we would need decades or even centuries maybe to be able to, to see those patterns. Um, AND in the context of literature, I mean, yeah, there's this really active program now in what's called the digital humanities, um, to analyze, uh, changes in literature from year to year, uh, like sort of statistically, like you can ask questions like, uh, how common is this particular topic among books that are being produced in a given year. And then if we look over many decades, uh, we look at the change in that topic in the same way we might study an evolutionary change in genetics like the frequency of that topic changing from year to year with the population. Um, AND so, uh, yeah, very recently, uh, I published a paper along with my, my, uh, colleague Oleg Sobchuk. Uh, THAT looked at the, uh, general changes in topics over about, uh, the, the late 1800s and early 1900s in, in English fiction. And uh we had this basic question about whether the the change was due mostly because Um, individual authors were adopting new topics as they arose, uh, so in the late 1800s you had people like Arthur Conan Doyle who were writing about detectives and detective fiction became extremely popular during this period of time. Uh, SO this is new, you can actually trace detectives as like a as as a genre, a subgenre here over time. Um, AND so, uh, yeah, it's really neat to know if something like that or war is another one in the, in the lead up to World War One, you see a lot of increases in interest in war as a topic, um. So is this due mostly to um Individual authors adopting something that's like a trend, like there's a fashion, there's something in fashion right now and people are picking it up, uh, or is it rather that the topic is becoming more common because there's like a new cohort of people who are coming in and they're the ones writing about this topic, the old guard, they're kind of traditional and they don't write about it, um, both of those could. Results in the same gross pattern, right? You could still see an increase either way if you had a new cohort coming in or if you had a or a cohort leaving actually would be another way it happens, uh, and uh uh because people are changing their kind of they're they're picking up the topic over the course of their careers and uh for the most part, uh, we found that the primary driver or the majority, the largest force in the English fiction sample that we looked at. Was uh new authors arriving and coming in with new ideas, uh, that then changed the composition of the pool of authors or pool of works for that particular year, closely followed by, uh, authors changing their behavior, so actually picking up topics that are that are trending at that particular time, so that's still going on, um, but, uh, we're sort of working in the framework of this famous quote from Max Planck. Uh, THAT, uh, he was talking about the, uh, the change in scientific ideas over time, so like specifically the adoption of quantum mechanics back in, you know, back in his day, and he argued that uh actually it's not the case that scientists are. Uh, ARE being exposed to this new idea and then adopting it, but rather that over the course of time the scientists who don't believe in something like quantum mechanics are relatively retire. And they're replaced by people who do believe in these things. And so there's this sort of short phrase that you used to describe this called science progresses one funeral at a time, um, which is a very pessimistic take on, uh, cultural change, uh, but it's something else so I think that's like, it's like a hypothesis, right, that we can test like is this really accurate for describing. Uh, DIFFERENT phenomena, and it seems like in the case of literature that it really is that, uh, that you do see, well, it's more like one, birth at a time because each new author is coming in with new ideas and they tend to be pretty consistent over the course of their careers. Uh, THIS is something that, uh, uh, my colleague Steven Vacy and, and Ted Underwood have shown. That uh within authors, there's a lot of consistency in in fiction, in, in, in, in written fiction. There tends to be a lot of consistency in their topical focus. Uh, AND so then when we do look at the changes in frequencies of particular topics. Um, THEY tend to correspond with demographic change, with the arrival of new individuals in a particular pool of authors."
+	},
+	{
+		"start_time": "45:07",
+		"speaker": "Ricardo Lopes",
+		"words": "OK, so basically a new cohort of individuals arrive with new ideas and then as the older ones retire, that's when they start talking about how the new generation is a bunch of degenerates and they're going to ruin everything and then they just die out and the younger ones can finally take over the scene."
+	},
+	{
+		"start_time": "45:33",
+		"speaker": "Bret Beheim",
+		"words": "Well, that's, that's definitely one way to interpret this. The, uh, extent to which people retiring has an impact is actually relatively small. This is something we think that that's, uh, it's a new observation that came from our analysis, um, and it's the reason we didn't call the paper one funeral at a time. We talked about it as 11 birth at a time, um, and that's, that's mostly because it's actually super neat. So the, um, the basic phenomenon that I think we've seen many times looking at different, uh, data sets and different cultural phenomena. You tend to have cohorts come in together with a particular topical focus, like it's the, you know, the moment in time where everybody is interested in this, and so all the new generation is coming in and they're they're very focused on this in their work. Um, AND then of course in the fullness of time, they're succeeded by other generations who come in and, and also have different focuses. Um, BUT individuals who come in together don't necessarily retire at the same time, right? Some individuals might retire very quickly. They die early, or they, you know, they leave the profession. Other individuals are around for 70 years, right? And so actually there's sort of this smear of retirements that take place over multiple new cohorts coming in. And as a result of that, just as like a general phenomenon talking about cultural change, retirement tends to be one of the weakest forces in describing why cultural change occurs, um, because it's not. It doesn't pulse in the same way that new cohorts when they arrive do or when there's some event that everybody is now super fixated on. So like, you know, AI is probably the most exciting thing right now when we're talking about sort of the zeitgeist is like everybody's engaging with AI now. I just saw something about Richard Dawkins engaging with AI and so obviously it's in the zeitgeist, every cohort is is talking about it, right? And so there's this pulse, there's this pulsiness to it. Uh, AND, uh, and you see those kinds of things with new cohorts arriving and you also see them with these sort of zeitgeist events that everybody participates in, uh, but not really with retirements for the most part, and so, uh, contrary to Max Planck, I think that the, uh, uh, for the most part it doesn't progress, you know, generally cultural change doesn't progress one funeral at a time, uh, just because of that."
+	},
+	{
+		"start_time": "47:59",
+		"speaker": "Ricardo Lopes",
+		"words": "Mhm, YEAH, yeah, but, but you're still going to have older individuals saying that the younger generation is a bunch of degenerates."
+	},
+	{
+		"start_time": "48:08",
+		"speaker": "Bret Beheim",
+		"words": "Absolutely, yeah, that's, that's always going to be the case, I think."
+	},
+	{
+		"start_time": "48:11",
+		"speaker": "Ricardo Lopes",
+		"words": "Yeah, so, but I mean"
+	},
+	{
+		"start_time": "48:14",
+		"speaker": "Bret Beheim",
+		"words": "more."
+	},
+	{
+		"start_time": "48:16",
+		"speaker": "Ricardo Lopes",
+		"words": "Uh, SO, uh, but more broadly, what are the mechanisms of cultural change? I mean, what do we know about that? What, what are the factors that drive cultural change?"
+	},
+	{
+		"start_time": "48:30",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, so I mean, you know, when you talk about this in a, in sort of a popular context, the basic question is like what is culture, like what are we talking about when we talk about cultural change? I mean the examples we've given so far are things like um, Fertility preferences and uh access to social media with cell phones, uh, material wealth is that cultural maybe I mean in an institutional context, it certainly seems like, you know, matrilineal and patrilineal inheritance systems are cultural, um, and then there's other things like, you know, topics in literature like if you write about detectives or not, you know, it seems like we're trying to make the case that that's clearly a cultural topic. So, I mean, from the perspective that I work in, which is cultural evolution. Uh, THE specific kind of culture that we're talking about, if it's technology or beliefs or institutions, uh, is sort of abstracted away a little bit, and we talk about it just in terms of information, like is it information that's moving from individual to individual across time or within a population. Um, AND so because it's very abstract, we can talk about kind of general mechanisms that cause cultures to change or cause cultural traditions to change, uh, and so there's demographic ones, of course, like you, you're talking about the, um. The process of individuals coming into a population, uh, replacing, uh, the cranky old guard, you know, that season is degenerates, um, but you also have in other contexts, not necessarily in, uh, in fiction, uh, in other creative contexts or cultural contexts, you also have very rapid social learning dynamics where individuals do actually adopt, um. New beliefs or new behaviors or new technologies. Uh, AS a result of the social environment around them, so that also is a big force when it comes to understanding change is, uh, what we focus on is what are called social learning strategies, like, how do you decide it's time to finally bite the bullet and, uh, you know, get a subscription to chat DPT or to cloud or something like that, right, which I think a bunch of people around me recently have been asking themselves, uh, or is it the case that your social network is, uh, Uh, is, is giving you signals that actually this might be a terrible idea that you want to avoid seeing, you see people going crazy because they're using AI to do all sorts of weird stuff, and so,"
+	},
+	{
+		"start_time": "50:59",
+		"speaker": "Ricardo Lopes",
+		"words": "yeah, or, or maybe, or maybe it's just a fad that's going to go away very quickly."
+	},
+	{
+		"start_time": "51:05",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, you remember NFTs, right? I mean, like, you know, like say no more, right? And if anybody who lost a lot of money buying NFTs listening to this right now will know exactly what I'm talking about, right? So, um, yeah, so these kinds of phenomena, I think, are, uh. Extremely fascinating because they involve um people's perceptions about the future, like what's going to happen next, uh, there's lots of things that, you know, you don't really know what the outcome is going to be. There's this opaqueness as well to these kinds of things. Uh, AND we often rely on our social environments for cues that tell us what a good idea is to do or not, um, and so, uh, there's lots of different sciences that, uh, people who study this draw upon to look at this. Evolutionary biology is one of them because I mean, obviously there's like an inheritance aspect to this as well, you know, looking at the language your parents speak versus the language you speak. Uh, AND then the language you might pass on to your, to your children if you have them, so sort of in like a vertical context, um, but then also dynamics between peers, like how peers socialize each other, almost like an epidemiological model, right, where information is flowing from like friend to friend in a school environment or from peer to peer in a work environment. Um, MOVING through a social network, and so doing analysis. Trying to predict how is something going to diffuse through a particular social environment, uh, that's one of the domains that that cultural evolution tends to focus on."
+	},
+	{
+		"start_time": "52:39",
+		"speaker": "Ricardo Lopes",
+		"words": "Yeah, explain this concept of evolutionary decomposition. I mean, what is that and how does it apply to cultural change?"
+	},
+	{
+		"start_time": "52:50",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, so this is, uh, something that I read about when I was in grad school, uh, that, uh, that comes from population biology, and, uh, when I was, uh, When I was a student, I was really interested in trying to understand how we can use these kinds of models to understand, uh, cultural processes and, and it was exactly the right moment that uh that I came across this, uh, this series of papers on evolutionary decomposition. Um, BECAUSE that was the, the problem that I was facing in the, in the data set that I was working with was I had this big historical data set of, uh, uh, strategic evolution in the game of Go, and I was trying to determine if I saw this increase in a particular strategy over the course of a couple of years, is that due to a new cohort arriving or is that due to, uh, people changing their behavior as they adopt, you know, the strategy strategically. And so I use this technique, uh, and the origin of this, there's this particular uh uh theorem or mathematical results in biology called the price equation, which is what evolutionary decomposition fundamentally is. So you're looking at some change, some trajectory of change over time. Uh, AND price, the price equation tells you how you can decompose that into different categories of process like natural selection or drift. Uh, YOU can separate these out. And measure how much of the changes due to one or the other mathematically, like how does it add up to give you the total change and so everything we've just been talking about with uh the authors of English fiction changing their behavior with topics, you know, coming in and out, uh, that's evolutionary decomposition to be able to say that, you know, it seems like entrances, the entrance effect in the decomposition is the strongest term. Uh, THAT comes from applying that approach, uh, but what's cool is that it doesn't have to be that way. So in the case of strategic evolution in competitive board games like chess and like go, um, we found that if you apply the decomposition method there, uh, cohorts are not important to understanding that dynamic, uh, and it, it sort of makes sense why. I mean, like if you're trying to use a competitive technology. That lets you have an edge in, you know, a strategic matchup with an opponent. Um, THERE'S much stronger incentive to adopt new ideas as they appear, almost immediately. So there's this very rapid diffusion of strategies as they're developed within this, within these games. And you see that with the decomposition, that players are highly flexible, unlike authors, players are highly flexible in their behavior. Um, AND, uh, and you can measure that out and sort of say, OK, well, if you see this kind of flexibility where individuals are changing their behavior dynamically over the course of their careers. Uh, THEN you can ask all sorts of interesting questions like where do they get their information from? Like who are the people that they trust to get the, you know, the latest news or, you know, are they, are they looking at prestigious people, uh, in more recent contexts, uh, you can ask, are they looking at, uh, really strong AI advisors who are giving them these ideas, right? So the social network becomes extremely interesting, uh, if you're observing people changing their behavior dynamically over the course of their careers."
+	},
+	{
+		"start_time": "56:24",
+		"speaker": "Ricardo Lopes",
+		"words": "Right, OK, so it's not really about, for example, Magnus Carlsen using a different opening strategy, strategy than Garry Kasparov just to piss him off, you know."
+	},
+	{
+		"start_time": "56:40",
+		"speaker": "Bret Beheim",
+		"words": "Well, that too, I mean, the, the, the other thing that's really neat about this kind of a, a setting in a competitive context is that there's sort of anti-coordination dynamics, right? Like you, you want to be able to surprise your opponent in a, in a competitive context with something they're not expecting. And so in that case, yeah, if you're tracking the frequencies of particular strategies, like there's going to be a preference for really rare stuff that might give you an edge over your opponent, right? That's, that maybe is different than. In, uh, uh, in the context of writing fiction where uh your work should be in a category that people recognize, it's got a brand associated with it, you know, genre tropes and things like that. Um, YOU know, you're not trying to defeat an opponent necessarily as directly in that context, but yeah, in chess, you know, you, you really do want to have that strategic edge that comes from surprising your opponent with a rare strategy. And so the, uh, the general phenomenon there is called negative frequency dependence. Yeah, uh, and the basic idea with that is just that there's, uh, there's advantages to having low frequency, uh, uh, options that people aren't expecting. The most common things maybe are too obvious or they don't give you the edge that you might be looking for, um, and so there was a really recent, uh couple of papers from, uh, uh, Igor Lapo and Mark Feldman. That argued that you can find negative frequency dependence in chess. Like if you look at historical chess games, you see a rare strategies becoming more common as a result of the fact that they're advantageous, because they're rare, specifically, so it's a bit like, I don't know, rock, paper, scissors or something like that, where there's this sick the cyclic aspect to which strategies are valuable."
+	},
+	{
+		"start_time": "58:22",
+		"speaker": "Ricardo Lopes",
+		"words": "Yeah, I mean, just to let people know that I know names of very famous chess players, but I don't follow competitive chess at all. I mean, it's very boring for me. I mean, I prefer reading a 7. 100 page anthropology textbook, then watching them competitive chess. I mean, Jesus Christ. No, no, not, not for me. I mean, if, if we're talking sports, I prefer, uh, soccer and wrestling then."
+	},
+	{
+		"start_time": "58:58",
+		"speaker": "Bret Beheim",
+		"words": "Well, you can do this with soccer too, actually. There's a paper by Alex Massuti that almost did the exact same analysis on, uh, football clubs. And uh looking at the the managers of different football clubs and sort of the strategies they're using because it's, I mean, maybe this is relevant for what's going on right now with the World Cup, but um I mean it's not, it's not a trivial task to be able to like manage all of these people on your team and try to get them to go, you know, cooperate with each other, and there's different personalities and some of them are prima donnas, right? And they might not get along, and so then your uh organizational strategy. As a coach or as a manager. Um, IS something that maybe is socially learned, like you're looking at role models who are effective managers or uh maybe ineffective managers and saying I definitely don't want to do that. And so that actually is another domain of of kind of cultural learning is uh the kind of strategies that you need to interact with people or to manage people in an organizational context, uh, so you can also model that you can say like what are the long term dynamics of uh uh organizational strategies with time, especially if they're associated with things like performance, like if you see a very effective uh club manager. Is it the case that they become like a role model and their ideas become copied by other individuals? I think that's generally the case, right? That, that, that, that that happens, maybe a bit more exciting for you than chess, uh, but I think that the underlying questions here are basically the same, which is how is, how is information about a very complex opaque problem being transmitted or is it being transmitted at all, or, or people just kind of doing their own thing each time, uh, and those are, I think, very basic fundamental questions about culture."
+	},
+	{
+		"start_time": "1:00:45",
+		"speaker": "Ricardo Lopes",
+		"words": "Oh, OK, yeah, I'm very excited now to see how things will play out in Real Madrid with Jose Mourinho moving there because there's a bunch of prima donnas there like Kylian Mbappe and Vinicius Jr. AND Mourinho also has a huge ego and so it's either he's going to be able to put a leash on Mbappe and Vinicius Jr. OR that's all going to explode."
+	},
+	{
+		"start_time": "1:01:13",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, well, you, you definitely are more of an expert on this than I am. Uh, MY perception is that, I mean, if you're trying to have an effective team, you need some prima donnas, right? Like this isn't just like a net drag here on performance, like having, uh, players who are, who are sort of virtuosos but are also very self-motivated. I mean that can be good for your team if you can manage it well, I think, right? I think that's accurate, but then of course there's obviously ways it can go horribly wrong. Um, YOU know, you don't want a team completely filled with prima donnas, I imagine."
+	},
+	{
+		"start_time": "1:01:49",
+		"speaker": "Ricardo Lopes",
+		"words": "Yeah, I, I, I, I mean, I, I, I guess that's some of them, you, you have to be able to put a leash on them because even though they score lots of goals, they don't participate in defensive movements, so like Mbappe and people like that, and then Real Madrid ends up not winning anything, so, you know."
+	},
+	{
+		"start_time": "1:02:12",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, I'll send you that paper actually by, uh, by Massuti that was specifically on this exact topic of social learning strategies among club managers. I think you find it really interesting."
+	},
+	{
+		"start_time": "1:02:21",
+		"speaker": "Ricardo Lopes",
+		"words": "Yeah, yeah, yeah, no, for sure, for sure. Uh, SO, uh, let me ask you then, when, particularly when it comes to cultural evolution and innovation dynamics, uh, how do factors like population size and information technology impact them?"
+	},
+	{
+		"start_time": "1:02:42",
+		"speaker": "Bret Beheim",
+		"words": "Uh, YEAH, so this is, this is a, uh, a very broad topic now that I think is, is showing up in a lot of the social sciences, economics and, uh, organizational science, management science, sociology. Um, THERE'S a lot of interest in these basic questions about how population size of the social network composition of a group affects outcomes like if they're trying to, uh, Uh, diffuse effective strategies within the population or invent a specific technology like which kinds of arrangements are more effective than others. Um, AND there's a lot of classic work that shows that there's a pretty strong relationship between population size and the overall cultural complexity or innovativeness of a particular population, so like patents, the number of patents being filed, uh, and, uh, uh, oceanic toolkits is another example here from thinking about a paper by Michelle Klein and Rob Boyd. Um, THE, uh, the basic idea here is just that to sustain some kind of complex tradition, you need more individuals, and, uh, there's modeling work that shows that that tends to scale logarithmically. So if you double the population size, um, you can also increase the number of, uh, complex cultural traits that you're sustaining. Uh, uh, BY every doubling, basically, so it's, it tends to be the same if you go from 100 to 1000, then if you go from 1000 to 10,000. Um, OR times it by 10 each time. So in, uh, in that work, there's kind of this basic idea that the, the bigger populations or the larger particular group of people tend to be the more complex cultural technology you can sustain. Um, MAYBE the more problems you can solve if everyone's trying to solve a particular problem like, you know, what are effective strategies for, for some complex problem like, like go or like chess. Um, IT'S changed a little bit in the last decade or two in, in looking at this topic. Um, THERE'S been some really interesting work that shows that actually you can have circumstances where really fully connected or dense social networks can actually impede the speed of innovation. Uh, VERSUS networks that are, uh, uh, what are considered to be small world networks, they're partially connected networks that have kind of local neighborhoods that are connected together by, by, uh, uh, these nodes that are called shortcut nodes, which, uh, which, which create these dyadic connections between neighborhoods. Um, SO there's some partial connectivity in the situation, uh, and those. Interestingly enough, they tend to maximize the effectiveness of exploring a complex, uh, problem task, where there's like multiple solutions that are possible. Some solutions can be built upon to produce additional solutions. Um, And it seems like what happens, just my read of the literature here is that when you have a fully connected network where solutions diffuse immediately through it, maybe through like a central hub or like an influencer or something like that, um, the basic problem is that you get stuck on this like local solution that does pretty well, but actually there's an alternative solution that's possible, which can be improved upon. And can result in an even better outcome for the group, but it's difficult to make that switch if everybody immediately diffuses to the local optimum. You kind of get stuck on like a, you know, metaphorically it's like an adaptive landscape. You're stuck on this local hill, and you're next to this really big mountain. But the trouble is you have to go down the hill to be able to start climbing the mountain, right? And, uh, and that's the task that's really greatly benefited by having this sort of distributed social network where different neighborhoods might come to different solutions. And uh if one neighborhood tends to come across the mountain first, then uh other groups won't get stuck on that, or sorry, they won't get stuck on the local optimum as easily, the little hill, uh, because there's this diversity of solutions, and so that uh has basically led to this kind of qualification of the original argument that there's this uh uh this basic scaling of population size and complexity. Um, THAT actually the social network structure matters a lot, like how homogeneous or how, how prone to a particular, uh, how prone to groupthink is a particular social network configuration, uh, how fast is the information diffuse, if it might even diffuse too fast, if everybody gets to the local optimum really quickly, uh, then it might be difficult for innovators to push us off of that optimum and lead to a cumulative improvement or cumulative exploration of the possibilities."
+	},
+	{
+		"start_time": "1:07:46",
+		"speaker": "Ricardo Lopes",
+		"words": "So I have one last topic I would like to ask you about. Um, I mean, when it comes to risk taking behavior under environmental uncertainty, and this is something that I've already explored on the show with different psychologists and sociologists, for example, um, how do individual experiences and culturally inherited information shape that kind of behavior?"
+	},
+	{
+		"start_time": "1:08:16",
+		"speaker": "Bret Beheim",
+		"words": "Yeah, this is a really interesting project uh that I recently participated in with uh uh uh some colleagues in a very abstract sense. So we're looking at this from a mathematical standpoint. Using a technique called mathematical modeling. Uh, BUT the goal is to try to sort of represent these real world phenomena about, uh, risk aversion and risk preferences, uh, over the course of, of, of lifespans. So I mean it's, it's generally the case empirically that we see, uh, children, uh, tend to have a much more tolerant view of risk than adults, like as they, as individuals age, they tend to become more risk averse. Um, AND so being able to understand that is a phenomenon I think is, is really a good starting place for, um. Uh, FOR thinking about this topic, so it's like, you know, what, what, what are the advantages as, as a child to, uh, uh, to being so risk tolerant, and our argument based on the, the model that we did, um, was that Um, it's really valuable to be able to learn how, uh, variable outcomes are. When you're young, uh, as long as you're not gonna experience the consequences of that, right, so there's this, I think this kind of argument that, uh, functionally childhood. In human populations is a chance for uh uh individuals to figure out how uncertain the environment is. Like if uh they try a particular strategy, and it turns out not to work, it's not going to leave them bankrupt for the most part if they're if they're a child, because they tend to be in a very safe and protected environment. Um, THAT'S not the case as adults, as we know. I mean, there's much more, uh. Possibilities for what's called ruin, uh, as an outcome as an adult than it is, as children, uh, and that's connected to the argument that, you know, functionally it's very valuable as children to be able to have that period of time where you learn the uncertainties of life without necessarily experiencing the consequences associated with making bad decisions, um, but then as we age and we do experience more, uh, sort of the, the, the friction that's associated with real consequences, uh, we have that. A long period of development to draw upon to be able to help us understand how uncertain a particular environment is, um. And the uh the the overall perspective that we're taking with this approach is that that's that's really valuable to be able to understand uncertainty, like, you know, what are the different outcomes that are possible and how likely are each one of them. Um, BUT the thing that's missing, uh, we argue in this paper is, uh, the probability of ruin itself. This is not something that's very easy to perceive, uh, for children because they're not really exposed to this, I mean, by design, like the whole idea of childhood, if we, if we think about this as an institution is try to buffer against. Uh, SEVERE consequences, um, and so you've got this really interesting social learning problem where you're learning about the probabilities of different outcomes in a given environment, uh, but trying to understand how close you are to a ruin threshold is actually really difficult to figure out and it's even difficult if you're, if you're in a social learning environment as a child, uh, and so, uh, that's something that we've been exploring in this, uh, this, this recent paper that you're, uh, that you're alluding to. Uh, WHERE the goal of the analysis is to try to model how individuals figure out what we call the wealth buffer, that is basically how far away are you from ruin. Um, AND it's, it's really difficult to tell cause I mean you could say, oh, I have a lot of wealth, you know, I, I must be far away from the buffer or the buffer must be really big, but if you're in a really uncertain environment, you could just be like two bad bets away from complete ruin, even if you have a lot of wealth. Uh, WHEREAS individuals who have very little wealth, I mean if they're in a very low risk environment, they might be hugely buffered, right? Because they have, uh, it, it takes a lot to be able to reach what we call the ruin threshold in that circumstance, um. And so that as a social learning problem we think is probably the origin of phenomena like poverty traps, like situations where individuals are are overly pessimistic. Uh, IN a particular environment, and they're not investing as much in the kinds of opportunities that would develop their own, uh, uh, betterment. Uh, EVEN if it was possible because they're so pessimistic, um, and, uh, and thinking about that from a developmental point of view, sort of modeling the origins of particular risk psychologies. Uh, WE think is a, uh, is maybe a useful place for, for thinking about this topic."
+	},
+	{
+		"start_time": "1:13:09",
+		"speaker": "Ricardo Lopes",
+		"words": "Yeah, OK, so basically I think that what we can conclude from this second entire section of our conversation today is that I mean, basically we have the old guard who are always trying to keep cultural wealth, I mean preserve. From these younger degenerates risk takers that are coming on the scene, and they, they fear that they will open the gates to the barbarians, but then they just die out and new cultural innovations come on and then it's all over again throughout, through time. So"
+	},
+	{
+		"start_time": "1:13:57",
+		"speaker": "Bret Beheim",
+		"words": "yeah, that's a, that's a great way to summarize that. I never thought about connecting things together like that, but that's fantastic."
+	},
+	{
+		"start_time": "1:14:03",
+		"speaker": "Ricardo Lopes",
+		"words": "Oh, and by the way, and I think that Jose Mourinho will not be successful in trying to rain down, uh, Kylian Mbappe and Vinicius Junior, so next year, Real Madrid will still be trophyless."
+	},
+	{
+		"start_time": "1:14:21",
+		"speaker": "Bret Beheim",
+		"words": "All right, you can, you can take that to the bank, maybe."
+	},
+	{
+		"start_time": "1:14:24",
+		"speaker": "Ricardo Lopes",
+		"words": "Yeah, I, I can perhaps bet on polymarket or something like that and, and, and earn like uh $10,000 next June."
+	},
+	{
+		"start_time": "1:14:36",
+		"speaker": "Bret Beheim",
+		"words": "So all right, you're on the record."
+	},
+	{
+		"start_time": "1:14:39",
+		"speaker": "Ricardo Lopes",
+		"words": "Yeah. OK, so Doctor Beheim, uh, just before we go, where can people find your work on the internet?"
+	},
+	{
+		"start_time": "1:14:48",
+		"speaker": "Bret Beheim",
+		"words": "Uh, WELL, I have a website, uh, BA Boeheim.com. Uh, SO if, if people are interested in this, they can of course check that out. And, uh, yeah, I'm very grateful for the opportunity to talk about this stuff. Uh, THANK you for all these interesting questions. I, I, uh, it's kind of a lot of, a lot of questions actually about work I've done. So, um, yeah, I really appreciate it."
+	},
+	{
+		"start_time": "1:15:10",
+		"speaker": "Ricardo Lopes",
+		"words": "No, yeah, thank you so much for doing this. It's been lots of fun. Thank you."
+	},
+	{
+		"start_time": "1:15:14",
+		"speaker": "Bret Beheim",
+		"words": "Right on. All"
+	},
+	{
+		"start_time": "1:15:15",
+		"speaker": "Ricardo Lopes",
+		"words": "right. Hi guys, thank you for watching this interview until the end. If you liked it, please share it, leave a like and hit the subscription button. The show is brought to you by Enlights, Learning and Development done differently. Check their website at lights.com and also please consider supporting the show on Patreon or PayPal. I would also like to give a huge thank you to my main patrons and PayPal supporters, Perergo Larsson, Jerry Mulleran, Frederick Sundo, Bernard Seaz Olaf, Alex, Adam Cassel, Matthew Whittingbird, Arnaud Wolf, Tim Hollis, Eric Elena, John Connors, Philip Forrest Connolly. Then Dmitri Robert Windegerru Inai Zu Mark Nevs, Colin Holbrookfield, Governor, Michel Stormir, Samuel Andre, Francis Forti Agnun, Sverggoo, and Hal Herzognon, Michel Jonathan Labrarinth, John Yardston, and Samuel Cerri, Hines, Mark Smith, John Ware, Tom Hammel, Sardusran, David Sloane Wilson, Yasilla Dezara Romain Roach, Diego Londono Correa. Yannik Punter DaRosmani, Charlotte Blis, Nicole Barbaro, Adam Hunt, Pavlostazevski, Alec Baka Madison, Gary G. Alman, Semov, Zal Adrian Yei Poltontin, John Barboza, Julian Price, Edward Hall, Edin Bronner, Douglas Fry, Franco Bartolotti, Gabriel P Scortez or Suliliski, Scott Zachary Fish, Tim Duffyani Smith, and Wisman. Daniel Friedman, William Buckner, Paul Georg Jarno, Luke Lovai, Georgios Theophannus, Chris Williamson, Peter Wolozin, David Williams, Dio Costa, Anton Ericsson, Charles Murray, Alex Shaw, Marie Martinez, Coralli Chevalier, Bangalore atheists, Larry D. Lee Junior. Old Eringbon. Esterri, Michael Bailey, then Spurber, Robert Grassy, Zigoren, Jeff McMahon, Jake Zul, Barnabas Raddix, Mark Kempel, Thomas Dovner, Luke Neeson, Chris Story, Kimberly Johnson, Benjamin Galbert, Jessica Nowicki, Linda Brendan, Nicholas Carlson, Ismael Bensleyman. George Ekoriati, Valentine Steinmann, Per Crawley, Kate Van Goler, Alexander Obert, Liam Dunaway, BR, Massoud Ali Mohammadi, Perpendicular, Jannes Hetner, Ursula Guinov, Gregory Hastings, David Pinsov, Sean Nelson, Mike Levin, and Jos Necht. A special thanks to my producers Iar Webb, Jim Frank, Lucas Stink, Tom Vanneden, Bernardine Curtis Dixon, Benedict Mueller, Thomas Trumbull, Catherine and Patrick Tobin, John Carlo Montenegro, Al Nick Cortiz, and Nick Golden, and to my executive producers, Matthew Lavender, Sergio Quadrian, Bogdan Kanis, and Rosie. Thank you for all."
+	}
+]

@@ -12,7 +12,9 @@
 		"Anthropology"
 	],
 	"title": "#1341 Bret Beheim: Wealth Inequality in Subsistence Societies, and Cultural Change",
-	"youtubeid": "uFF5_5X9qGU"
+	"vtt": "1341.vtt",
+	"youtubeid": "uFF5_5X9qGU",
+	"transcript": "1341.lines.json"
 }
 ---
 RECORDED ON JUNE 15th 2026.  
