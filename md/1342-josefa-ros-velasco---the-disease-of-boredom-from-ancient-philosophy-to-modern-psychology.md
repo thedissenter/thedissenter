@@ -12,7 +12,9 @@
 		"Philosophy"
 	],
 	"title": "#1342 Josefa Ros Velasco - The Disease of Boredom: From Ancient Philosophy to Modern Psychology",
-	"youtubeid": "YCBzPfmUPPY"
+	"vtt": "1342.vtt",
+	"youtubeid": "YCBzPfmUPPY",
+	"transcript": "1342.lines.json"
 }
 ---
 RECORDED ON DECEMBER 3rd 2026.  
