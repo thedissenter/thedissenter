@@ -12,7 +12,9 @@
 		"Psychology"
 	],
 	"title": "#1343 James Kimmel: The Science of Revenge",
-	"youtubeid": "aQK7cpjA6iY"
+	"vtt": "1343.vtt",
+	"youtubeid": "aQK7cpjA6iY",
+	"transcript": "1343.lines.json"
 }
 ---
 RECORDED ON MARCH 12th 2026.  
