@@ -12,7 +12,9 @@
 		"Anthropology"
 	],
 	"title": "#1344 Gilbert Herdt - Moral Panics, Sex Panics: Fear and the Fight over Sexual Rights",
-	"youtubeid": "3p4xqxfqP6w"
+	"vtt": "1344.vtt",
+	"youtubeid": "3p4xqxfqP6w",
+	"transcript": "1344.lines.json"
 }
 ---
 RECORDED ON SEPTEMBER 10th 2026.  
