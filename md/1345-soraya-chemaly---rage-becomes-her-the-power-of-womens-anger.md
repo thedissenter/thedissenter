@@ -13,7 +13,9 @@
 		"Philosophy"
 	],
 	"title": "#1345 Soraya Chemaly - Rage Becomes Her: The Power of Women's Anger",
-	"youtubeid": "p8jxEi9CAPE"
+	"vtt": "1345.vtt",
+	"youtubeid": "p8jxEi9CAPE",
+	"transcript": "1345.lines.json"
 }
 ---
 RECORDED ON SEPTEMBER 15th 2026.  
