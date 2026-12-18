@@ -13,7 +13,9 @@
 		"General Science"
 	],
 	"title": "#1346 Luke Kemp - Goliath's Curse: The History and Future of Societal Collapse (part 2)",
-	"youtubeid": "oGgdKipb1Uk"
+	"vtt": "1346.vtt",
+	"youtubeid": "oGgdKipb1Uk",
+	"transcript": "1346.lines.json"
 }
 ---
 Dr. Luke Kemp is Research Affiliate and former Research Associate at the University of Cambridge. He looks at the past (civilization collapses) and future (climate change and emerging technologies) to guide policy in the present. He is an honorary lecturer in environmental policy at the Australian National University (ANU), holds a PhD in international relations from the ANU and was previously a senior economist at Vivid Economics. He is the author of Goliath's Curse: The History and Future of Societal Collapse.
