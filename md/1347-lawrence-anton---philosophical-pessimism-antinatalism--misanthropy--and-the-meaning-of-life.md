@@ -12,7 +12,9 @@
 		"Philosophy"
 	],
 	"title": "#1347 Lawrence Anton - Philosophical Pessimism: Antinatalism, Misanthropy, and The Meaning of Life",
-	"youtubeid": "DtQDPxQxFsY"
+	"vtt": "1347.vtt",
+	"youtubeid": "DtQDPxQxFsY",
+	"transcript": "1347.lines.json"
 }
 ---
 RECORDED ON NOVEMBER 26th 2026.  
