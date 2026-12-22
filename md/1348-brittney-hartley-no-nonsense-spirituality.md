@@ -12,7 +12,9 @@
 		"Philosophy"
 	],
 	"title": "#1348 Brittney Hartley: No Nonsense Spirituality",
-	"youtubeid": "mTZkMxpHiTk"
+	"vtt": "1348.vtt",
+	"youtubeid": "mTZkMxpHiTk",
+	"transcript": "1348.lines.json"
 }
 ---
 RECORDED ON DECEMBER 9th 2026.  
