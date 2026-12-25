@@ -13,7 +13,9 @@
 		"Philosophy"
 	],
 	"title": "#1349 Erik Angner: How Economics Can Save the World",
-	"youtubeid": "QFJBcA8izSM"
+	"vtt": "1349.vtt",
+	"youtubeid": "QFJBcA8izSM",
+	"transcript": "1349.lines.json"
 }
 ---
 RECORDED ON SEPTEMBER 21st 2026.  
