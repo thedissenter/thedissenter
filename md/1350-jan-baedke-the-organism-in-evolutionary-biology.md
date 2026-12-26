@@ -13,7 +13,9 @@
 		"Philosophy"
 	],
 	"title": "#1350 Jan Baedke: The Organism in Evolutionary Biology",
-	"youtubeid": "99LIt2ZcGCg"
+	"vtt": "1350.vtt",
+	"youtubeid": "99LIt2ZcGCg",
+	"transcript": "1350.lines.json"
 }
 ---
 RECORDED ON FEBRUARY 6th 2026.  
