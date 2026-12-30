@@ -12,7 +12,9 @@
 		"Philosophy"
 	],
 	"title": "#1351 Karl Widerquist: The Ethics and Economics of Universal Basic Income",
-	"youtubeid": "LaXeWx6ktEo"
+	"vtt": "1351.vtt",
+	"youtubeid": "LaXeWx6ktEo",
+	"transcript": "1351.lines.json"
 }
 ---
 RECORDED ON SEPTEMBER 24th 2026.  
