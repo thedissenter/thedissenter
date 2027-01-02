@@ -12,7 +12,9 @@
 		"Anthropology"
 	],
 	"title": "#1352 Joshua Brahinsky: Charismatic Prayer, Evangelical Christianity, and Political Activism",
-	"youtubeid": "KXsc6uTUKxA"
+	"vtt": "1352.vtt",
+	"youtubeid": "KXsc6uTUKxA",
+	"transcript": "1352.lines.json"
 }
 ---
 RECORDED ON JULY 14th 2026.  
